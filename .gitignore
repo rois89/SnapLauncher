@@ -1,0 +1,15 @@
+# Build output
+SnapLauncher.app/
+.build/
+*.dSYM/
+
+# Compiled training tool binary
+Training/train_classifier
+
+# Your own trained model and any raw training clips that might end up
+# in the project folder, never commit these, they're personal.
+Training/SnapClassifier.mlmodel
+Training/*.mlmodelc
+
+# macOS
+.DS_Store
